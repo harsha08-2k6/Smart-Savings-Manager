@@ -1,0 +1,87 @@
+# Dependencies
+node_modules/
+backend_fastapi/venv/
+backend_fastapi/__pycache__/
+backend_fastapi/.pytest_cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend_fastapi/.env
+
+# Build outputs
+frontend/dist/
+frontend/build/
+backend_fastapi/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+
+# Database
+*.sqlite
+*.db
+
+# Supabase
+supabase/.temp/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# TypeScript
+*.tsbuildinfo
